@@ -1,5 +1,5 @@
 // Isi dengan URL Web App Google Apps Script (berakhiran /exec). Kosong = mode demo.
-export const API_URL = '';
+export const API_URL = 'https://script.google.com/macros/s/AKfycbwU_Vl4pZEQXxsOR35lLIrfeh6k5Dje6VaimD6o1PJ0pmJPvy6MPe8UWKlqIfLYdp_9/exec';
 const KEY = 'garuda.aspirasi.v1', TTL = 120000;
 const DEMO = [
   { id: 'd1', nama: 'Rani', daerah: 'Pekanbaru, Riau', sila: 3, komentar: 'Beda suku, satu tujuan. Semoga kita makin saling jaga.', likes: 12 },
