@@ -1,0 +1,43 @@
+/* 1. Primitive */
+:root{--c-ink:#0B0F17;--c-ink-2:#141B28;--c-gold:#D4AF37;--c-red:#E0182D;--c-white:#F7F4EC;--c-mute:#A9B0BF;
+--s1:4px;--s2:8px;--s3:16px;--s4:24px;--s5:48px;--s6:96px;--r:14px;--f-display:'Playfair Display',Georgia,serif;--f-sans:'Inter',system-ui,sans-serif;
+/* 2. Semantic */
+--bg:var(--c-ink);--surface:var(--c-ink-2);--text:var(--c-white);--text-2:var(--c-mute);--accent:var(--c-gold);--danger:var(--c-red);--line:rgba(212,175,55,.28);
+/* 3. Component */
+--card-bg:color-mix(in srgb,var(--surface) 82%,transparent);--btn-bg:var(--accent);--btn-fg:var(--c-ink)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1rem/1.65 var(--f-sans);overflow-x:hidden}
+h1,h2,h3{font-family:var(--f-display);line-height:1.15;margin:0 0 var(--s3)}
+h1{font-size:clamp(2.6rem,8vw,5.5rem)}h2{font-size:clamp(2rem,5vw,3rem)}p{max-width:66ch;margin:0 0 var(--s3)}
+a{color:var(--accent)}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.sr{position:absolute;left:-9999px}
+nav{position:fixed;inset:0 0 auto;z-index:10;display:flex;gap:var(--s3);justify-content:center;flex-wrap:wrap;padding:var(--s2);background:linear-gradient(var(--bg),transparent)}
+nav a{padding:12px var(--s3);min-height:44px;color:var(--text);text-decoration:none}nav a:hover{color:var(--accent)}
+.hero{position:relative;min-height:100svh;display:grid;align-items:end;padding:var(--s6) var(--s4) var(--s5)}
+#hero-canvas{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.hero>div,section>*{position:relative;z-index:1}
+.hero p{color:var(--text-2);font-size:1.2rem}
+section{position:relative;padding:var(--s6) var(--s4);max-width:1100px;margin:0 auto}
+.band{background:linear-gradient(180deg,transparent,rgba(224,24,45,.08),transparent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:0 var(--s4);border:0;border-radius:99px;background:var(--btn-bg);color:var(--btn-fg);font:600 1rem var(--f-sans);text-decoration:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--line)}
+.grid{display:grid;gap:var(--s3);grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--card-bg);border:1px solid var(--line);border-radius:var(--r);padding:var(--s4)}
+.sila{color:var(--accent);transition:transform .2s}.sila:hover,.sila:focus-visible{transform:translateY(-4px)}
+.sila h3{margin-top:var(--s3)}.sila p{color:var(--text)}.sila-name{font-weight:600}.digital{color:var(--text-2)!important;font-size:.95rem}
+.glass{background:rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.avatar{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font:700 1.8rem var(--f-display);background:linear-gradient(135deg,var(--c-red),var(--c-gold));color:var(--c-ink);margin-bottom:var(--s3)}
+.role{color:var(--accent)}
+#timeline{list-style:none;margin:var(--s4) 0;padding:0 0 0 var(--s4);border-left:2px solid var(--line)}
+#timeline li{margin-bottom:var(--s4)}#timeline time{font:600 1.1rem var(--f-display);color:var(--accent)}
+form{display:grid;gap:var(--s3);grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-bottom:var(--s5)}
+label{display:grid;gap:var(--s1);font-size:.9rem;color:var(--text-2)}.wide{grid-column:1/-1}
+input,select,textarea{min-height:44px;padding:10px var(--s3);border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--text);font:inherit}
+.hp{position:absolute;left:-9999px}
+.note .msg{font:1.1rem/1.5 var(--f-display)}.by{color:var(--text-2);font-size:.85rem}
+.like{min-height:44px;min-width:44px;border:1px solid var(--line);border-radius:99px;background:none;color:var(--accent);cursor:pointer;font:inherit}
+.bar{display:grid;grid-template-columns:64px 1fr 32px;gap:var(--s2);align-items:center;margin-bottom:var(--s2)}
+.track{height:12px;background:var(--surface);border-radius:99px;overflow:hidden}.track span{display:block;height:100%;background:linear-gradient(90deg,var(--c-red),var(--c-gold));transition:width .5s}
+.bar i{font-style:normal;color:var(--text-2)}
+footer{text-align:center;padding:var(--s5);color:var(--text-2)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
